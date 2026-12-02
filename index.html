@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madrassah Family</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="w">
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            MADRASSAH <span>FAMILY</span>
+        </a>
+
+        <div class="nav-links">
+            <a href="index.html">Accueil</a>
+            <a href="#cours">Nos cours</a>
+            <a href="#apropos">À propos</a>
+            <a href="#reserver" class="nav-button">Réserver</a>
+        </div>
+
+    </nav>
+
+
+    <!-- ACCUEIL -->
+    <header id="accueil">
+
+        <p class="tag">BIENVENUE CHEZ MADRASSAH FAMILY</p>
+
+        <h1>Apprenez et progressez avec Madrassah Family</h1>
+
+        <p class="sub">
+            Plus de 20 ans d'expérience dans l'enseignement.
+            Des cours en ligne pour apprendre à son rythme,
+            mieux comprendre et progresser.
+        </p>
+
+        <a href="#cours" class="btn">Découvrir nos cours</a>
+
+    </header>
+
+
+    <!-- LES COURS -->
+    <section id="cours">
+
+        <p class="tag">NOS COURS</p>
+
+        <h2>Découvrez nos cours</h2>
+
+        <p class="section-description">
+            Choisissez le cours qui vous intéresse et découvrez
+            tout ce qu'il faut savoir.
+        </p>
+
+        <div class="g">
+
+            <a href="soutien.html" class="c course-card">
+                <h3>Soutien scolaire</h3>
+                <p>Pour mieux comprendre les cours et progresser.</p>
+                <span class="course-link">En savoir plus →</span>
+            </a>
+
+            <a href="mathematiques.html" class="c course-card">
+                <h3>Mathématiques</h3>
+                <p>Pour comprendre les maths et s'entraîner avec des exercices.</p>
+                <span class="course-link">En savoir plus →</span>
+            </a>
+
+            <a href="physique-chimie.html" class="c course-card">
+                <h3>Physique-chimie</h3>
+                <p>Pour découvrir les sciences et mieux comprendre les notions.</p>
+                <span class="course-link">En savoir plus →</span>
+            </a>
+
+            <a href="arabe.html" class="c course-card">
+                <h3>Arabe</h3>
+                <p>Apprendre à lire et à comprendre l'arabe avec la méthode de Médine.</p>
+                <span class="course-link">En savoir plus →</span>
+            </a>
+
+            <a href="coran.html" class="c course-card">
+                <h3>Coran</h3>
+                <p>Améliorer sa lecture et apprendre à mémoriser le Coran.</p>
+                <span class="course-link">En savoir plus →</span>
+            </a>
+
+            <a href="tajwid.html" class="c course-card">
+                <h3>Poèmes de tajwid</h3>
+                <p>Découvrir et apprendre les poèmes de référence du tajwid.</p>
+                <span class="course-link">En savoir plus →</span>
+            </a>
+
+            <a href="hadiths.html" class="c course-card">
+                <h3>Les 40 hadiths de Nawawi</h3>
+                <p>Lire, apprendre et comprendre les 40 hadiths.</p>
+                <span class="course-link">En savoir plus →</span>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- DEROULEMENT -->
+    <section id="apropos">
+
+        <p class="tag">COMMENT ÇA SE PASSE ?</p>
+
+        <h2>Comment réserver un cours ?</h2>
+
+        <div class="g">
+
+            <div class="c">
+                <h3>01. Choisissez un créneau</h3>
+                <p>Choisissez une date et une heure pour une première séance de 15 minutes.</p>
+            </div>
+
+            <div class="c">
+                <h3>02. Recevez une confirmation</h3>
+                <p>Vous recevrez un message pour confirmer votre réservation.</p>
+            </div>
+
+            <div class="c">
+                <h3>03. Commencez à apprendre</h3>
+                <p>Nous faisons le point sur vos besoins et commençons les cours à votre rythme.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- RESERVATION -->
+    <section id="reserver">
+
+        <p class="tag">RÉSERVATION</p>
+
+        <h2>Réservez votre première séance</h2>
+
+        <p class="sub">
+            Remplissez les informations ci-dessous pour demander
+            une première séance de 15 minutes.
+        </p>
+
+        <div class="c">
+
+            <label for="nom">Prénom et nom</label>
+            <input type="text" id="nom" placeholder="Votre prénom et nom">
+
+            <label for="cours-choisi">Quel cours souhaitez-vous suivre ?</label>
+
+            <select id="cours-choisi">
+                <option value="">Choisir un cours</option>
+                <option>Soutien scolaire</option>
+                <option>Mathématiques</option>
+                <option>Physique-chimie</option>
+                <option>Arabe</option>
+                <option>Coran</option>
+                <option>Poèmes de tajwid</option>
+                <option>40 hadiths de Nawawi</option>
+            </select>
+
+            <h3>Choisissez une date</h3>
+
+            <div class="days" id="days"></div>
+
+            <h3>Choisissez une heure</h3>
+
+            <div class="slots" id="slots"></div>
+
+            <button class="btn" type="button" onclick="reserver()">
+                Envoyer ma demande
+            </button>
+
+            <p id="msg"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT WHATSAPP -->
+    <a href="https://wa.me/0603695638"
+       class="whatsapp-float"
+       target="_blank"
+       rel="noopener">
+        Nous contacter
+    </a>
+
+
+    <!-- PIED DE PAGE -->
+    <footer>
+
+        <h3>MADRASSAH FAMILY</h3>
+
+        <p>Apprendre, comprendre et progresser ensemble.</p>
+
+        <a href="#accueil">Retour en haut ↑</a>
+
+    </footer>
+
+</div>
+
+
+<script>
+
+    let dateChoisie = "";
+    let heureChoisie = "";
+
+    const jours = document.getElementById("days");
+    const horaires = document.getElementById("slots");
+
+    const heuresDisponibles = [
+        "10:00", "11:00", "14:00",
+        "16:00", "17:00", "18:00",
+        "19:00", "20:00"
+    ];
+
+
+    // AFFICHER LES DATES
+
+    for (let i = 0; i < 7; i++) {
+
+        const date = new Date();
+        date.setDate(date.getDate() + i);
+
+        const bouton = document.createElement("button");
+
+        bouton.type = "button";
+        bouton.className = "chip";
+
+        const texte = date.toLocaleDateString("fr-FR", {
+            weekday: "short",
+            day: "numeric",
+            month: "short"
+        });
+
+        bouton.textContent = texte;
+
+        bouton.onclick = function () {
+
+            document.querySelectorAll("#days .chip").forEach(b => {
+                b.classList.remove("on");
+            });
+
+            bouton.classList.add("on");
+
+            dateChoisie = date.toLocaleDateString("fr-FR");
+
+        };
+
+        jours.appendChild(bouton);
+
+    }
+
+
+    // AFFICHER LES HORAIRES
+
+    heuresDisponibles.forEach(heure => {
+
+        const bouton = document.createElement("button");
+
+        bouton.type = "button";
+        bouton.className = "chip";
+        bouton.textContent = heure;
+
+        bouton.onclick = function () {
+
+            document.querySelectorAll("#slots .chip").forEach(b => {
+                b.classList.remove("on");
+            });
+
+            bouton.classList.add("on");
+
+            heureChoisie = heure;
+
+        };
+
+        horaires.appendChild(bouton);
+
+    });
+
+
+    // ENVOYER LA DEMANDE
+
+    function reserver() {
+
+        const nom = document.getElementById("nom").value.trim();
+        const cours = document.getElementById("cours-choisi").value;
+
+        if (!nom || !cours || !dateChoisie || !heureChoisie) {
+
+            document.getElementById("msg").textContent =
+                "Merci de remplir toutes les informations.";
+
+            return;
+
+        }
+
+        const numeroWhatsApp = "0603695638";
+
+        const message =
+            "Bonjour Madrassah Family ! Je souhaite réserver une séance d'essai de 15 minutes.\n\n" +
+            "Nom : " + nom + "\n" +
+            "Cours : " + cours + "\n" +
+            "Date : " + dateChoisie + "\n" +
+            "Horaire : " + heureChoisie;
+
+        window.open(
+            "https://wa.me/" + numeroWhatsApp + "?text=" + encodeURIComponent(message),
+            "_blank"
+        );
+
+    }
+
+</script>
+
+</body>
+</html>

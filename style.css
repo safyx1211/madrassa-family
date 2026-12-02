@@ -1,0 +1,558 @@
+/* =================================
+   COURS AVEC Madrassah Family
+   Identité naturelle et éditoriale
+================================= */
+:root {
+    --fond: #FAF6F2;
+    --blanc: #FFFFFF;
+    --vert: #783D50;
+    --vert-clair: #F0E3E8;
+    --dore: #B49ABF;
+    --texte: #45343B;
+    --gris: #857780;
+    --bordure: #E9DDE3;
+}
+
+/* BASE */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--fond);
+    color: var(--texte);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+}
+
+.w {
+    max-width: 1160px;
+    margin: auto;
+    padding: 0 35px;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 0;
+    border-bottom: 1px solid var(--bordure);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--fond);
+}
+
+.logo {
+    color: var(--texte);
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--vert);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--texte);
+    font-size: 14px;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: var(--dore);
+}
+
+.nav-links .nav-button {
+    background: var(--vert);
+    color: var(--blanc);
+    padding: 10px 19px;
+    border-radius: 3px;
+}
+
+.nav-links .nav-button:hover {
+    background: var(--texte);
+    color: white;
+}
+
+/* PRESENTATION */
+
+header {
+    text-align: center;
+    padding: 75px 20px 55px;
+}
+
+header .tag {
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(38px, 5vw, 58px);
+    font-weight: normal;
+    line-height: 1.2;
+    color: var(--texte);
+    margin-bottom: 20px;
+}
+
+h1 span {
+    color: var(--vert);
+}
+
+.sub {
+    max-width: 620px;
+    margin: 0 auto 30px;
+    color: var(--gris);
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.tag {
+    display: inline-block;
+    color: var(--vert);
+    background: var(--vert-clair);
+    padding: 6px 13px;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    border-radius: 2px;
+}
+
+/* BOUTONS */
+
+.btn {
+    display: inline-block;
+    background: var(--vert);
+    color: var(--blanc);
+    padding: 13px 25px;
+    border-radius: 3px;
+    text-decoration: none;
+    border: 1px solid var(--vert);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.25s ease, color 0.25s ease;
+}
+
+.btn:hover {
+    background: var(--texte);
+    border-color: var(--texte);
+    transform: none;
+}
+
+/* ACCUEIL */
+
+#accueil {
+    text-align: center;
+    padding: 95px 25px 85px;
+    margin-top: 25px;
+    background: var(--blanc);
+    border: 1px solid var(--bordure);
+    border-radius: 2px;
+}
+
+#accueil .tag {
+    margin-bottom: 15px;
+}
+
+#accueil h1 {
+    font-size: clamp(42px, 6vw, 68px);
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+#accueil h1 span {
+    color: var(--vert);
+}
+
+#accueil .sub {
+    max-width: 650px;
+    margin: 0 auto 30px;
+}
+
+/* SECTIONS */
+
+section {
+    padding: 55px 0;
+}
+
+h2 {
+    color: var(--texte);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 32px;
+    font-weight: normal;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.section-description {
+    text-align: center;
+    color: var(--gris);
+    margin: -10px auto 30px;
+    max-width: 650px;
+}
+
+/* CARTES DES COURS */
+
+.g {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.c {
+    background: var(--blanc);
+    border: 1px solid var(--bordure);
+    border-radius: 3px;
+    padding: 30px;
+    transition: border-color 0.25s ease;
+}
+
+.course-card,
+.course-card:visited,
+.course-card:hover,
+.course-card:active {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+}
+
+.course-card:hover {
+    border-color: var(--vert);
+    transform: none;
+    box-shadow: none;
+}
+
+.course-card h3 {
+    color: var(--texte);
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.course-card p {
+    color: var(--gris);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.course-card .course-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: var(--vert);
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.course-card:hover .course-link {
+    color: var(--dore);
+}
+
+.course-link {
+    display: inline-block;
+    margin-top: 18px;
+    color: var(--vert);
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.course-link:hover {
+    color: var(--dore);
+}
+
+/* DEROULEMENT */
+
+ol {
+    max-width: 650px;
+    margin: auto;
+    padding-left: 25px;
+    color: var(--gris);
+}
+
+ol li {
+    margin-bottom: 15px;
+}
+
+/* DETAILS DES COURS */
+
+.detail-section {
+    padding: 40px 0;
+}
+
+.detail-card {
+    background: var(--blanc);
+    border: 1px solid var(--bordure);
+    border-radius: 3px;
+    padding: 45px;
+    max-width: 850px;
+    margin: 25px auto;
+}
+
+.detail-card h2 {
+    text-align: left;
+    color: var(--texte);
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.detail-card h3 {
+    color: var(--vert);
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: normal;
+    margin: 32px 0 12px;
+}
+
+.detail-card p,
+.detail-card li {
+    color: var(--gris);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.detail-card ul {
+    padding-left: 22px;
+    margin: 15px 0 25px;
+}
+
+.detail-card li {
+    margin-bottom: 9px;
+}
+
+.detail-card .btn {
+    margin-top: 25px;
+}
+
+/* FORMULAIRE */
+
+#reserver .c {
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 38px;
+    background: var(--blanc);
+    border: 1px solid var(--bordure);
+    border-radius: 3px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin: 20px 0 8px;
+    color: var(--texte);
+    font-size: 14px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid var(--bordure);
+    border-radius: 3px;
+    background: var(--blanc);
+    font-size: 15px;
+    color: var(--texte);
+    font-family: inherit;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: var(--vert);
+}
+
+/* JOURS ET HORAIRES */
+
+.days,
+.slots {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.chip {
+    padding: 10px 15px;
+    background: var(--blanc);
+    border: 1px solid var(--bordure);
+    border-radius: 3px;
+    color: var(--texte);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.chip:hover {
+    border-color: var(--vert);
+}
+
+.chip.on {
+    background: var(--vert);
+    color: white;
+    border-color: var(--vert);
+}
+
+#reserver .btn {
+    width: 100%;
+    margin-top: 25px;
+}
+
+#msg {
+    margin-top: 15px;
+    color: var(--vert);
+    text-align: center;
+}
+
+/* WHATSAPP */
+
+.whatsapp-float {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    z-index: 999;
+    padding: 13px 20px;
+    background: var(--vert);
+    color: white;
+    text-decoration: none;
+    border-radius: 3px;
+    font-size: 13px;
+    font-weight: 600;
+    box-shadow: none;
+    transition: background 0.2s ease;
+}
+
+.whatsapp-float:hover {
+    background: var(--texte);
+    transform: none;
+}
+
+/* PIED DE PAGE */
+
+footer {
+    margin-top: 55px;
+    padding: 40px 20px;
+    text-align: center;
+    background: var(--vert-clair);
+    border-top: 1px solid var(--bordure);
+}
+
+footer h3 {
+    color: var(--texte);
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: normal;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: var(--gris);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+footer a {
+    color: var(--vert);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* ADAPTATION AUX TELEPHONES */
+
+@media screen and (max-width: 700px) {
+
+    .w {
+        padding: 0 17px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 16px;
+        padding: 18px 0;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 17px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    header {
+        padding: 55px 10px 40px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    h2 {
+        font-size: 27px;
+    }
+
+    #accueil {
+        padding: 60px 17px;
+    }
+
+    #accueil h1 {
+        font-size: 42px;
+    }
+
+    .g {
+        grid-template-columns: 1fr;
+    }
+
+    .c {
+        padding: 24px;
+    }
+
+    .detail-card {
+        padding: 25px;
+        margin: 15px 0;
+    }
+
+    .detail-card h2 {
+        font-size: 26px;
+    }
+
+    #reserver .c {
+        padding: 23px;
+    }
+
+    section {
+        padding: 38px 0;
+    }
+
+    .whatsapp-float {
+        right: 12px;
+        bottom: 12px;
+        padding: 11px 15px;
+        font-size: 12px;
+    }
+}
